@@ -40,8 +40,8 @@ export default {
         link: 'https://www.liuzepeng.com',
       },
       {
-        label: 'evex.one',
-        link: 'https://evex.one/',
+        label: 'eval-exec.com',
+        link: 'https://eval-exec.com/',
       },
   ]
 }
